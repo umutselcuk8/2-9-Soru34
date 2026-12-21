@@ -46,6 +46,4 @@ Did you mean? always (0.50)
 
 - Şube: 2
 - Grup no: 9
-- Üyeler:
--     24181616758 Umut Selçuk
--     24181616759 Recep Baş
+- Üyeler: Umut Selçuk (24181616758), Recep Baş (24181616759)

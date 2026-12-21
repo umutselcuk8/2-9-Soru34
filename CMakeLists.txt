@@ -1,7 +1,7 @@
-cmake_minimum_required(VERSION 4.3)
+cmake_minimum_required(VERSION 3.10)
 project(projeSoru34 C)
 
-set(CMAKE_C_STANDARD 23)
+set(CMAKE_C_STANDARD 11)
 
 add_executable(projeSoru34 main.c)
 # words.txt dosyasını programın çalıştığı klasöre kopyala
